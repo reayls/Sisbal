@@ -1,0 +1,47 @@
+## Ignorar binarios de compilación y carpetas de objetos
+[Bb]in/
+[Oo]bj/
+
+## Archivos y carpetas del sistema
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+## Archivos específicos de Visual Studio
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.userprefs
+
+## Otros archivos y directorios autogenerados
+*.log
+*.err
+*.cache
+*.bak
+*.tmp
+*.swp
+*.pdb
+
+## Paquetes NuGet
+*.nupkg
+packages/
+
+## Entornos locales (Logs de log4net, etc)
+E:/logs/
+
+## Herramientas de análisis / cobertura
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.trx
+*.testsettings
+
+## Archivos de migración de WebDeploy (Publish)
+*.Publish.xml
+*.pubxml
+*.pubxml.user
+
+## Archivos Secretos o de Configuración Local (Opcional - Quitar si ocupas versionar appsettings)
+# appsettings.Development.json
+# appsettings.Local.json
